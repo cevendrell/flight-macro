@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:00:28+00:00",
+  "generated_at": "2026-12-26T03:00:40+00:00",
   "origin": {
     "name": "Aarhus, Denmark",
     "lat": 56.16,
@@ -7,11 +7,6 @@
     "note": "One antenna. One sky. Everything that flies overhead."
   },
   "snapshots": [
-    {
-      "name": "snapshots_2026-11-26.parquet",
-      "path": "data/adsb/snapshots/snapshots_2026-11-26.parquet",
-      "bytes": 476996
-    },
     {
       "name": "snapshots_2026-11-27.parquet",
       "path": "data/adsb/snapshots/snapshots_2026-11-27.parquet",
@@ -155,34 +150,39 @@
     {
       "name": "snapshots_2026-12-25.parquet",
       "path": "data/adsb/snapshots/snapshots_2026-12-25.parquet",
-      "bytes": 6036
+      "bytes": 312688
+    },
+    {
+      "name": "snapshots_2026-12-26.parquet",
+      "path": "data/adsb/snapshots/snapshots_2026-12-26.parquet",
+      "bytes": 8515
     }
   ],
   "flights": [
     {
       "name": "flights_2026-08.parquet",
       "path": "data/adsb/flights/flights_2026-08.parquet",
-      "bytes": 220453
+      "bytes": 220342
     },
     {
       "name": "flights_2026-09.parquet",
       "path": "data/adsb/flights/flights_2026-09.parquet",
-      "bytes": 1813578
+      "bytes": 1814491
     },
     {
       "name": "flights_2026-10.parquet",
       "path": "data/adsb/flights/flights_2026-10.parquet",
-      "bytes": 1795725
+      "bytes": 1800801
     },
     {
       "name": "flights_2026-11.parquet",
       "path": "data/adsb/flights/flights_2026-11.parquet",
-      "bytes": 1448849
+      "bytes": 1449860
     },
     {
       "name": "flights_2026-12.parquet",
       "path": "data/adsb/flights/flights_2026-12.parquet",
-      "bytes": 1230063
+      "bytes": 1254187
     }
   ],
   "enrichment": [
@@ -204,7 +204,7 @@
     {
       "name": "routes.parquet",
       "path": "data/adsb/enrichment/routes.parquet",
-      "bytes": 47575
+      "bytes": 47613
     }
   ]
 }
